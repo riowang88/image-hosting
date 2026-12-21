@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 820" width="760" height="820">
+  <rect x="0" y="0" width="760" height="820" fill="#FFFFFF" />
+
+  <!-- 标题区 -->
+  <text x="380" y="42" text-anchor="middle" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#1A202C">公众号发表功能被屏蔽 · 解封实操流程</text>
+  <text x="380" y="68" text-anchor="middle" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#4A5568">基于本次 4.1.2 内容侵权申诉经历整理（前后耗时 6 天）</text>
+
+  <!-- 阶段 1 -->
+  <rect x="32" y="92" width="696" height="192" rx="10" fill="#EDF2F7" stroke="#4A6FA5" stroke-width="1.5" />
+  <text x="52" y="120" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#2D4A7A">阶段 1 · 收到违规通知后先走常规申诉</text>
+
+  <rect x="52" y="136" width="290" height="128" rx="8" fill="#FFFFFF" stroke="#718BAE" stroke-width="1.5" />
+  <text x="70" y="164" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1A202C">按通知清理违规项</text>
+  <text x="70" y="192" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 删除被判侵权的文章</text>
+  <text x="70" y="218" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 清理自动回复、自定义菜单</text>
+  <text x="70" y="244" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 签写《情况说明及整改承诺书》</text>
+
+  <polyline points="342,200 410,200" fill="none" stroke="#718BAE" stroke-width="2" />
+  <polygon points="418,200 407,194 407,206" fill="#718BAE" />
+  <text x="380" y="188" text-anchor="middle" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#2D4A7A">提交申诉</text>
+
+  <rect x="418" y="136" width="290" height="128" rx="8" fill="#FFFFFF" stroke="#718BAE" stroke-width="1.5" />
+  <text x="436" y="164" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1A202C">等待系统审核结果</text>
+  <text x="436" y="192" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 通过：直接恢复发表功能</text>
+  <text x="436" y="218" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 失败：查看“审核描述”原因</text>
+  <text x="436" y="244" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#4A5568">（本次连败且驳回原因为空）</text>
+
+  <!-- 阶段 1 -> 阶段 2 连线 -->
+  <polyline points="563,264 563,304 380,304 380,322" fill="none" stroke="#718BAE" stroke-width="2" />
+  <polygon points="380,330 374,319 386,319" fill="#718BAE" />
+  <rect x="414" y="292" width="116" height="24" rx="4" fill="#FFFFFF" />
+  <text x="472" y="309" text-anchor="middle" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#2D4A7A">常规申诉失败</text>
+
+  <!-- 阶段 2 -->
+  <rect x="32" y="330" width="696" height="202" rx="10" fill="#EDF2F7" stroke="#4A6FA5" stroke-width="1.5" />
+  <text x="52" y="358" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#2D4A7A">阶段 2 · 转人工客服提交材料复核</text>
+
+  <rect x="52" y="374" width="290" height="138" rx="8" fill="#FFFFFF" stroke="#718BAE" stroke-width="1.5" />
+  <text x="70" y="402" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1A202C">发送完整整改证据</text>
+  <text x="70" y="428" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 申诉失败与原因为空截图</text>
+  <text x="70" y="452" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 已签字的整改承诺书</text>
+  <text x="70" y="476" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 后台发表记录（证明已删文）</text>
+  <text x="70" y="500" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 说明自动回复与菜单已清</text>
+
+  <polyline points="342,443 410,443" fill="none" stroke="#718BAE" stroke-width="2" />
+  <polygon points="418,443 407,437 407,449" fill="#718BAE" />
+  <text x="380" y="431" text-anchor="middle" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#2D4A7A">申请复核</text>
+
+  <rect x="418" y="374" width="290" height="138" rx="8" fill="#FFFFFF" stroke="#718BAE" stroke-width="1.5" />
+  <text x="436" y="402" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#2D4A7A">复核仍被拒（常见卡点）</text>
+  <text x="436" y="430" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 回复“未全面整改规范”</text>
+  <text x="436" y="458" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 不告知具体哪篇文章违规</text>
+  <text x="436" y="486" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 要求自行排查或提交授权证明</text>
+
+  <!-- 阶段 2 -> 阶段 3 连线 -->
+  <polyline points="563,512 563,552 380,552 380,570" fill="none" stroke="#718BAE" stroke-width="2" />
+  <polygon points="380,578 374,567 386,567" fill="#718BAE" />
+  <rect x="394" y="540" width="156" height="24" rx="4" fill="#FFFFFF" />
+  <text x="472" y="557" text-anchor="middle" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#2D4A7A">查不出具体卡在哪篇</text>
+
+  <!-- 阶段 3 -->
+  <rect x="32" y="578" width="696" height="182" rx="10" fill="#EDF2F7" stroke="#4A6FA5" stroke-width="1.5" />
+  <text x="52" y="606" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#2D4A7A">阶段 3 · 彻底清理后再次申请复核</text>
+
+  <rect x="52" y="622" width="290" height="118" rx="8" fill="#FFFFFF" stroke="#718BAE" stroke-width="1.5" />
+  <text x="70" y="650" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1A202C">先备份，再清空历史文章</text>
+  <text x="70" y="678" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 本地或博客做好文章备份</text>
+  <text x="70" y="702" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 删除公众号内全部历史文章</text>
+  <text x="70" y="726" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 确认自动回复、菜单已清空</text>
+
+  <polyline points="342,681 410,681" fill="none" stroke="#718BAE" stroke-width="2" />
+  <polygon points="418,681 407,675 407,687" fill="#718BAE" />
+  <text x="380" y="669" text-anchor="middle" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#2D4A7A">再次复核</text>
+
+  <rect x="418" y="622" width="290" height="118" rx="8" fill="#FFFFFF" stroke="#2D4A7A" stroke-width="2" />
+  <text x="436" y="650" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#2D4A7A">审核通过，完成解封</text>
+  <text x="436" y="678" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 收到“申诉审核通过”通知</text>
+  <text x="436" y="702" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#1A202C">• 发表功能恢复正常</text>
+  <text x="436" y="726" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#4A5568">• 后续避开同类内容防止封号</text>
+
+  <!-- 底部说明 -->
+  <text x="380" y="792" text-anchor="middle" font-family="PingFang SC, -apple-system, Microsoft YaHei, sans-serif" font-size="14" fill="#4A5568">注：清空历史文章仅适用于实在排查不出具体违规项的情况，删文不可逆，动手前务必先备份。</text>
+</svg>
